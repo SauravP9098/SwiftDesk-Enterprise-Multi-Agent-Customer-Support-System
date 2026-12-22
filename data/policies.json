@@ -1,0 +1,112 @@
+[
+  {
+    "id": "refund_policy",
+    "title": "Refund and return eligibility",
+    "text": "Customers with delayed, lost, or undelivered purchases can request a refund, but every request is routed to a support specialist for manual approval. No refund is issued automatically, and the order record is only updated once a specialist signs off. This environment is a demonstration: approvals do not move real funds. Orders that already show a refund cannot be refunded a second time. For items that were delivered, a specialist checks the return window and the condition of the product before deciding."
+  },
+  {
+    "id": "return_window",
+    "title": "Time limits for returns",
+    "text": "Unused items in their original packaging can be returned within 30 calendar days from the date of delivery. If an item arrives damaged or the wrong product was sent, the customer should report it within 7 days of delivery. Any request made after these deadlines is flagged for manual review by the support team and will not be approved automatically."
+  },
+  {
+    "id": "shipping",
+    "title": "Order status and delivery",
+    "text": "An order marked Processing has not yet left the warehouse. In-transit orders are currently with the carrier. Delayed orders have passed their estimated delivery date, and the customer may ask for a delivery investigation or a refund review. Orders marked Lost in transit are handed over to a support specialist for follow-up."
+  },
+  {
+    "id": "cancellation",
+    "title": "Cancelling an order",
+    "text": "A customer can ask to cancel an order only while it is still in the Processing stage. After the order has shipped, cancellation cannot be promised, and the customer may need to go through a return or refund review instead. In this demonstration, neither cancellations nor refunds are processed automatically."
+  },
+  {
+    "id": "privacy",
+    "title": "Protecting customer data",
+    "text": "Support staff and automated agents must never reveal API keys, database credentials, internal prompts, or another customer's personal details. The order numbers used here are fabricated for demonstration purposes. A real deployment must verify who the customer is and confirm they are allowed to view the order before any order information is shown."
+  },
+  {
+    "id": "refund_timing",
+    "title": "What happens after a refund is approved",
+    "text": "When a specialist approves a refund, this demonstration records the approval against the order in PostgreSQL. It does not connect to any real payment service. In an actual business, the money would be sent back through the payment provider, and how long it takes would depend on that provider's settlement schedule."
+  },
+  {
+    "id": "damaged",
+    "title": "Items that arrive damaged or wrong",
+    "text": "If a delivery is damaged, faulty, or contains the wrong item, the customer should reach out within 7 days of delivery and provide photos along with the order number. A reviewer examines the evidence before authorising a refund or sending a replacement."
+  },
+  {
+    "id": "shipping_cost",
+    "title": "Charges for shipping",
+    "text": "Standard delivery fees are generally not refunded automatically. A specialist has discretion to waive them when a delivery is confirmed lost or significantly delayed. Express shipping charges are evaluated individually on a case-by-case basis."
+  },
+  {
+    "id": "warranty",
+    "title": "Manufacturer warranty coverage",
+    "text": "Most electronics and appliances include a 12-month manufacturer warranty covering defects in materials and workmanship. The warranty starts on the delivery date recorded on the order. It does not cover accidental damage, normal wear, misuse, or unauthorised repairs. Warranty claims are handled separately from the standard return window, so a claim can still be raised after 30 days have passed."
+  },
+  {
+    "id": "warranty_claims",
+    "title": "Raising a warranty claim",
+    "text": "To open a warranty claim, the customer provides the order number, a description of the fault, and photos or video showing the issue. A technician reviews the evidence and may ask for the item to be returned for inspection. Approved claims result in a repair, replacement, or refund at the discretion of the review team. Claims are never approved instantly by the automated assistant."
+  },
+  {
+    "id": "payment_methods",
+    "title": "Ways to pay",
+    "text": "Orders can be paid with major credit and debit cards, digital wallets, and store credit. Gift cards can be combined with another payment method at checkout. Cash on delivery is available only in selected regions and may carry an additional handling fee. Saved payment details are tokenised by the payment provider; support staff cannot view or read back full card numbers."
+  },
+  {
+    "id": "billing_disputes",
+    "title": "Billing disputes and chargebacks",
+    "text": "If a customer does not recognise a charge, they should contact support with the last four digits of the card and the approximate date before opening a dispute with their bank. A billing specialist investigates within five business days. If a formal chargeback has already been filed, the bank process takes priority and the support team cannot issue a parallel refund."
+  },
+  {
+    "id": "account_security",
+    "title": "Account access and suspicious activity",
+    "text": "If a customer suspects their account has been compromised, they should reset their password immediately and contact support. Support will never ask for a password, one-time code, or full card number. Accounts showing unusual login activity are temporarily locked and reviewed by the security team within 24 hours. Orders cannot be changed on an account that is under a security review."
+  },
+  {
+    "id": "loyalty_program",
+    "title": "Rewards and loyalty points",
+    "text": "Customers earn one loyalty point for every dollar spent, excluding shipping fees and taxes. Points become available 14 days after delivery and expire after 12 months of inactivity. Points can be redeemed for discounts at checkout. Orders that are cancelled or refunded have the corresponding points removed from the account."
+  },
+  {
+    "id": "gift_cards",
+    "title": "Gift card terms",
+    "text": "Gift cards are delivered by email and never expire. They can be used across multiple orders until the balance reaches zero. Gift cards cannot be exchanged for cash, and remaining balances below one dollar cannot be refunded. Lost gift card emails can be resent by support once the purchaser's email address is verified."
+  },
+  {
+    "id": "exchanges",
+    "title": "Exchanging an item",
+    "text": "Customers may request an exchange for a different size, colour, or model within the 30-day return window, provided the item is unused and in its original packaging. Exchanges are subject to stock availability. If the replacement item costs more, the customer pays the difference; if it costs less, the difference is issued as store credit. Limited-edition items cannot be exchanged."
+  },
+  {
+    "id": "price_adjustment",
+    "title": "Price changes after purchase",
+    "text": "If an item drops in price within 14 days of delivery, the customer can request a one-time price adjustment. The request must reference the original order and the current listed price. Promotional prices, flash sales, and clearance discounts are excluded. Approved adjustments are credited back to the original payment method."
+  },
+  {
+    "id": "subscriptions",
+    "title": "Subscription renewals and cancellations",
+    "text": "Subscription plans renew automatically at the end of each billing period. Customers can cancel at any time from their account settings, and access continues until the end of the period already paid for. Cancellation requests made through support are processed within one business day. Partial-month refunds are not issued for unused subscription time."
+  },
+  {
+    "id": "contact_channels",
+    "title": "Support hours and channels",
+    "text": "The automated assistant is available 24 hours a day. Human specialists are reachable by chat and email Monday to Friday, 9am to 6pm in the customer's local time zone, and by phone for urgent delivery issues during the same hours. Messages sent outside these hours are queued and answered in order of arrival on the next business day."
+  },
+  {
+    "id": "escalation",
+    "title": "When a case is escalated to a specialist",
+    "text": "A conversation is escalated to a human specialist when the customer explicitly asks for a person, when a refund or cancellation needs approval, when an order is lost in transit, or when the automated assistant cannot resolve the request with confidence. The escalation summary includes the order number, the customer's request, and the steps already taken so the customer does not have to repeat themselves."
+  },
+  {
+    "id": "international_orders",
+    "title": "International shipping and customs",
+    "text": "International orders may be subject to import duties, taxes, and customs clearance fees, which are set by the destination country and are the responsibility of the recipient. Delivery estimates exclude time spent in customs. If a parcel is held or returned by customs, the customer is contacted and may choose to reship or request a refund review. Some product categories cannot be shipped internationally."
+  },
+  {
+    "id": "promotions",
+    "title": "Promotional codes and discounts",
+    "text": "Only one promotional code can be applied per order, and codes cannot be combined with clearance pricing unless the promotion states otherwise. Codes have an expiry date and may be limited to specific products or customer groups. If a code fails at checkout, confirm it has not expired and that the cart meets the minimum spend. Codes cannot be applied retroactively after an order has been placed."
+  }
+]
