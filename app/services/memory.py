@@ -6,7 +6,7 @@ from app.config import settings
 
 DIM = 1024
 
-@lru_cache(maxsize=1)
+@lru_cache(max_size=1)
 def client():
     from pinecone import Pinecone
     if not settings.pinecone_api_key:
@@ -18,7 +18,7 @@ def ensure_index():
     pc = client()
     if settings.pinecone_index not in pc.list_indexes().names():
         pc.create_index(name=settings.pinecone_index, dimension=DIM, metric='cosine',
-                        spec=ServerlessSpec(cloud=settings.pinecone_cloud, region_name=settings.pinecone_region))
+                        spec=ServerlessSpec(cloud=settings.pinecone_cloud, region=settings.pinecone_region))
 
     for _ in range(60):
         info = pc.describe_index(settings.pinecone_index)
